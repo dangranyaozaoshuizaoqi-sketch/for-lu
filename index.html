@@ -4,9 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>致 親愛的Lu · 一封私密来信</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Noto+Serif+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-deep: #1b1715;
@@ -21,8 +18,8 @@
       --wax-light: #b54545;
       --gold: #c6a164;
       --gold-soft: rgba(198, 161, 100, 0.28);
-      --serif-zh: "Noto Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
-      --serif-en: "Cormorant Garamond", "Georgia", "Times New Roman", serif;
+      --serif-zh: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "PingFang SC", "SimSun", Georgia, serif;
+      --serif-en: "Georgia", "Times New Roman", "Songti SC", serif;
     }
 
     * {
@@ -231,9 +228,10 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 22px;
-      color: #f6e7cc;
-      font-family: var(--serif-en);
+      font-size: 24px;
+      font-weight: 600;
+      color: #fff6e5;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
       transition: all 0.2s ease;
     }
 
@@ -276,14 +274,19 @@
     }
 
     .key-btn {
-      height: 48px;
+      height: 50px;
       border-radius: 12px;
-      border: 1px solid rgba(250, 245, 236, 0.12);
-      background: rgba(250, 245, 236, 0.05);
+      border: 1px solid rgba(250, 245, 236, 0.14);
+      background: rgba(250, 245, 236, 0.06);
       color: #f6efe4;
-      font-family: var(--serif-en);
-      font-size: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 21px;
+      font-weight: 500;
       cursor: pointer;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+      -webkit-user-select: none;
       transition: all 0.15s ease;
       display: flex;
       align-items: center;
@@ -1043,7 +1046,7 @@
       function renderPin() {
         pinDots.forEach((dot, idx) => {
           if (idx < currentPin.length) {
-            dot.textContent = '•';
+            dot.textContent = currentPin[idx];
             dot.classList.add('filled');
           } else {
             dot.textContent = '';
